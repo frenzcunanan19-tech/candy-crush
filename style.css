@@ -1,0 +1,16 @@
+body{
+    background-image:url(background.jpg);
+}
+.content{
+    
+    background-color: brown;
+    margin-top: 90px;
+    padding: 200px;
+    padding: 200px;
+    margin: 200px;
+    height: 600px;
+}
+.reset{
+    
+    margin-left: 290px;
+}
